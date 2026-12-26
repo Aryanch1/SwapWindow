@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#3B1032",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      },
+      "package": "com.aryanmouli.swapwindow"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.aryanmouli.swapwindow",
+      "supportsTablet": true
+    },
+    "name": "SwapWindow",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-status-bar",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFF8F0",
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-font",
+      "@react-native-google-signin/google-signin",
+      "expo-image-picker"
+    ],
+    "scheme": "swapwindow",
+    "slug": "swapwindow",
+    "userInterfaceStyle": "light",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "static"
+    }
+  }
+}
